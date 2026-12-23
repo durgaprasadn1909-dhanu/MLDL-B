@@ -1,0 +1,358 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyN2PhJZmD+1OQP2iagZtrXG",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/durgaprasadn1909-dhanu/MLDL-B/blob/main/week%20one\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jgiWyBz0NMc_",
+        "outputId": "f7083c98-8671-42be-a5f5-5357f1e88ef7"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Welcome to Machine Learning Laboratory\n",
+            "Course Code: 23EC9203\n",
+            "Department: Electronics and Communication Engineering\n",
+            "My First Python Program\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"Welcome to Machine Learning Laboratory\")\n",
+        "print(\"Course Code: 23EC9203\")\n",
+        "print(\"Department: Electronics and Communication Engineering\")\n",
+        "print(\"My First Python Program\")\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = \"Rahul\"\n",
+        "age = 20\n",
+        "percentage = 85.5\n",
+        "\n",
+        "print(name)\n",
+        "print(age)\n",
+        "print(percentage)\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "o2mn80sYNQDQ",
+        "outputId": "94e932b5-f8c1-4b7d-a707-d82b9954b05e"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Rahul\n",
+            "20\n",
+            "85.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "student_name = \"Ravi\"\n",
+        "age = 20\n",
+        "percentage = 87.5\n",
+        "is_student = True\n",
+        "\n",
+        "print(\"Student Name:\", student_name)\n",
+        "print(\"Age:\", age)\n",
+        "print(\"Percentage:\", percentage)\n",
+        "print(\"Is Student:\", is_student)\n",
+        "\n",
+        "print(type(student_name))\n",
+        "print(type(age))\n",
+        "print(type(percentage))\n",
+        "print(type(is_student))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "i4YvDW0sNtQ9",
+        "outputId": "c8171144-47f3-4a84-87a6-a405f7027829"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Student Name: Ravi\n",
+            "Age: 20\n",
+            "Percentage: 87.5\n",
+            "Is Student: True\n",
+            "<class 'str'>\n",
+            "<class 'int'>\n",
+            "<class 'float'>\n",
+            "<class 'bool'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = input(\"Enter your name: \")\n",
+        "roll_no = input(\"Enter your roll number: \")\n",
+        "\n",
+        "print(\"Student Name:\", name)\n",
+        "print(\"Roll Number:\", roll_no)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "LEq4eQlxNy4b",
+        "outputId": "ad671ad9-75d7-4c9e-ad60-54baab0b8722"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: dhanu\n",
+            "Enter your roll number: A24126512195\n",
+            "Student Name: dhanu\n",
+            "Roll Number: A24126512195\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "age = input(\"Enter your age: \")\n",
+        "print(type(age))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nxKtBR6zOAUB",
+        "outputId": "6d0d1c4c-8c03-4d96-d22d-5e1c602408b5"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your age: 19\n",
+            "<class 'str'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "\n",
+        "total = a + b\n",
+        "\n",
+        "print(\"Sum:\", total)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "3yPfTEjxOH57",
+        "outputId": "c8f81545-aec4-4dbe-bfcb-3937aafe638c"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 16\n",
+            "Enter second number: 17\n",
+            "Sum: 33\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = float(input(\"Enter first number: \"))\n",
+        "b = float(input(\"Enter second number: \"))\n",
+        "\n",
+        "print(\"Addition:\", a + b)\n",
+        "print(\"Subtraction:\", a - b)\n",
+        "print(\"Multiplication:\", a * b)\n",
+        "\n",
+        "if b != 0:\n",
+        "    print(\"Division:\", a / b)\n",
+        "else:\n",
+        "  print(\"Division is not possible because the second number is zero.\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Xt5qeg5IOOAS",
+        "outputId": "d44fadd4-251f-4b30-d8f5-8b6b4b11fd16"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 17\n",
+            "Enter second number: 34\n",
+            "Addition: 51.0\n",
+            "Subtraction: -17.0\n",
+            "Multiplication: 578.0\n",
+            "Division: 0.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "m1 = float(input(\"Enter marks in Subject 1: \"))\n",
+        "m2 = float(input(\"Enter marks in Subject 2: \"))\n",
+        "m3 = float(input(\"Enter marks in Subject 3: \"))\n",
+        "\n",
+        "average = (m1 + m2 + m3) / 3\n",
+        "\n",
+        "print(\"Average Marks:\", average)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "R3ehUERAOY3l",
+        "outputId": "546957b2-bcd7-4c6e-8e8e-7d37ae271fa7"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter marks in Subject 1: 12\n",
+            "Enter marks in Subject 2: 23\n",
+            "Enter marks in Subject 3: 34\n",
+            "Average Marks: 23.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "voltage = float(input(\"Enter voltage in volts: \"))\n",
+        "current = float(input(\"Enter current in amperes: \"))\n",
+        "\n",
+        "power = voltage * current\n",
+        "\n",
+        "print(\"Voltage:\", voltage, \"V\")\n",
+        "print(\"Current:\", current, \"A\")\n",
+        "print(\"Electrical Power:\", power, \"W\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UUULWmJZOgS0",
+        "outputId": "f0f00385-63cf-438a-bdd9-a87e63a34c39"
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter voltage in volts: 347\n",
+            "Enter current in amperes: 12\n",
+            "Voltage: 347.0 V\n",
+            "Current: 12.0 A\n",
+            "Electrical Power: 4164.0 W\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "45t1 = float(input(\"Enter first temperature reading: \"))\n",
+        "t2 = float(input(\"Enter second temperature reading: \"))\n",
+        "t3 = float(input(\"Enter third temperature reading: \"))\n",
+        "\n",
+        "average_temperature = (t1 + t2 + t3) / 3\n",
+        "\n",
+        "print(\"Temperature Readings:\", t1, t2, t3)\n",
+        "print(\"Average Temperature:\", average_temperature, \"°C\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "LZa76yP3OwmA",
+        "outputId": "31cf02f6-da85-4e58-f217-1662fd1ade79"
+      },
+      "execution_count": 12,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first temperature reading: 30\n",
+            "Enter second temperature reading: 34\n",
+            "Enter third temperature reading: 34\n",
+            "Temperature Readings: 30.0 34.0 34.0\n",
+            "Average Temperature: 32.666666666666664 °C\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
